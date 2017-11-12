@@ -87,8 +87,8 @@ It is responsibility of the user to at all times retain control of the Ethereum 
 
 ## The frontend
 
-While the transaction creating the user record in the smart contract is being mined, the user sees a progress bar or a spificator. Once the transaction has completed, we open a form to customize the look and feel of the dApp frontend. 
+While the transaction creating the user record in the smart contract is being mined, the user sees a progress bar or a [spificator](https://blog.ambrosus.com/spificator-a-usability-pattern-for-dapps-1ae52de94ec1). Once the transaction has completed, we open a form to customize the look and feel of the dApp frontend. 
 
-При этом, фронтенд уже доступен в Интернет по ссылке на нашем хостинге, например https://ibuildapp.com/dapps/{dapp_id}/. Фронтенд представляет собой html-страницу с подключаемыми стилями и скриптами, в том числе скриптом, отвечающим за взаимодействие со нашим смарт-контрактом (адрес нашего смарт-контракта известен заранее).
+Meanwhile, the frontend is already accessible at a location like https://ibuildapp.com/dapps/{dapp_id}/. The frontend is an HTML page with CSS styles and scripts including the script responsible for interaction with our smart contract.
 
-Пользователь может кастомизировать фронтенд приложения: изменить цвет кнопок и текста, фоновое изображение… Пользовательские значения настроек шаблона сохраняются в базу данных и подставляются на html-шаблон приложения при его загрузке по ссылке.
+The user can customize the frontend of dApp: change the color of button and/or test, background image. The user changes get saved in database and used in HTML template when the dApp is shown by the browser.
