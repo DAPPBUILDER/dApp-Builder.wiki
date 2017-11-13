@@ -2,7 +2,7 @@
 
 The purpose of **dApp Builder** is to bring smart contract technology to the business users who do not necessarily have the technical know-how to create smart contract.
 
-You can think of **dApp Builder** as an online [Microsoft FrontPage](https://en.wikipedia.org/wiki/Microsoft_FrontPage) for smart contracts.
+You can think of **dApp Builder** as [WIX.com](https://www.wix.com/) for smart contracts.
 
 ## User Identity
 
