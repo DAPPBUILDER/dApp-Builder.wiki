@@ -40,7 +40,7 @@ Once the user has logged into our system, she can do one of the two things:
 The following smart contracts will be initially available on **dApps Builder** platform
 
 1. **Voting**
-    1. in *dApp Builder* the owner customizes:
+    1. in **dApp Builder** the owner customizes:
         1. the list of options/candidates to vote for, giving them
             1. a name/description
             1. a picture (optionally)
