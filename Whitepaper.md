@@ -4,15 +4,16 @@ The purpose of **dApp Builder** is to bring smart contract technology to the bus
 
 You can think of **dApp Builder** as [WIX.com](https://www.wix.com/) for smart contracts.
 
-## User Identity
+## User Authentication
 
 For the purposes of **dApp Builder** we will need to have a strong user identity. This is especially necessary in a corporate/enterprise environment. 
 
-We are not going to develop our own login/password system but instead we will integrate with such such strong identity providers as
+We are not going to develop our own authentication system but instead we will integrate with identity providers such as
 1. Google.com (OAUTH)
 1. Civic.com (JWT Token)
+1. Others will become added if requested by users
 
-The user will login into our system using one of these identity providers.
+The user will authenticate with our system using one of the above identity providers.
 
 ## Interaction of authenticated users with the system:
 
