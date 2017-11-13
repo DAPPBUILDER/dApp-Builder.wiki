@@ -14,20 +14,21 @@ We are not going to develop our own login/password system but instead we will in
 
 The user will login into our system using one of these identity providers.
 
-## Once the user has logged into our system, she can do one of the two things:
+## Interaction of authenticated users with the system:
 
-1. Customize a mobile UI/UX to one of the standard dApps developed by **dApps Builder**. The description of these dApps is available below. In this case we provide to the users something like [WIX.com](https://www.wix.com/) for smart contracts.
+Once the user has logged into our system, she can do one of the two things: 
 
-    The UI/UX of dApp created using such constructor is accessible from:
-    1. a mobile device where dApp is integrated as a widget. In this case connection to Blockchain, signing of the transactions, saving of the accounts happens by means built into the widget.
-    1. a regular webpage which can be looked at by a regular desktop browser.
-In this case for integration with methods of smart contract the user has to use MetaMask or a similar solution.
+1. Customize a UI/UX of one of the standard dApps developed by **dApps Builder**. The description of these dApps is available below. In this case we provide to the users something like [WIX.com](https://www.wix.com/) for smart contracts.
+
+    The UI/UX of dApp created using such a constructor is accessible from:
+    1. a regular webpage which can be looked at by a regular desktop browser. In this case for integration with methods of smart contract the user has to use MetaMask or a similar solution.
+    1. a mobile device where dApp is integrated as a widget. In this case connection to Blockchain, signing of the transactions, saving of the accounts happens by means of [Ethereum Mobile Wallet](https://github.com/iBuildApp/dApp-Builder/) built into the widget.
 
 1. Provide us with an address of user smart contract already published in Ethereum blockchain. In this case we will:
 
     1. Inspect the address of this smart contract pulling out [Contract Metadata](https://solidity.readthedocs.io/en/develop/metadata.html) and [Application binary Interface](https://solidity.readthedocs.io/en/develop/abi-spec.html).
     1. Automatically create WEBAPI methods under https://dapps.ibuildapp.com accessing the methods of user smart contract
-    1. Let user create and publish mobile widgets and templates a-la https://www.ibuildapp.com/ accessing the user's smart contract through our WEBAPI (underneath this WEBAPI will be using [Ethereum Web3 package](https://github.com/ethereum/web3.js/).). These widgets and templates  will be published on [IBuildapp Marketplace](https://ibuildapp.com/marketplace/Templates/?all=1) in a special category of smart contracts with sub-categories for
+    1. Let user create and publish desktop and mobile widgets and templates a-la https://www.ibuildapp.com/ accessing the user's smart contract through our WEBAPI (underneath this WEBAPI will be using [Ethereum Web3 package](https://github.com/ethereum/web3.js/).). These widgets and templates  will be published on [IBuildapp Marketplace](https://ibuildapp.com/marketplace/Templates/?all=1) in a special category of smart contracts with sub-categories for
 
       	 TODO: insert here the slide with categories  
 
@@ -45,7 +46,7 @@ The following smart contracts will be initially available on **dApps Builder** p
         1. whether or not the voting is "blind"
     1. the module widget shows:
         1. a list of configured candidates with pictures and click on a candidate image/name to record his/her vote
-            1. The vote of the mobile user gets recorded in Ethereum blockchain through a WEBAPI call to a method of **dApp Builder** voting smart contract;
+            1. The vote of the user gets recorded in Ethereum blockchain through a WEBAPI call to a method of **dApp Builder** voting smart contract;
         1. Also shown are:
             1. If the voting is "blind" - how many votes are given for which candidate
             1. if the voting is not "blind" - how many votes are given for which candidate and by whom
@@ -58,10 +59,10 @@ The following smart contracts will be initially available on **dApps Builder** p
         1. the time after which the bids are no longer accepted
         1. the Ethereum address of the "oracle" (could be his/her own address)
         1. A small amount of Ether that "bet oracle" gets for his fair choosing of the winning bet
-    1. The mobile widget shows:
+    1. The mobule widget shows:
         1. For those who are not "bet oracle"
-            1. an option to let mobile user to bet a certain amount of ether on each bid option (provided that the time has not expired);
-                1. the bet of the mobile user gets recorded in the blockchain through a WEBAPI call to a method of "dApp Builder" Betting smart contract. The amount of bet is transferred to "dApp Builder" Betting smart contract
+            1. an option to let user to bet a certain amount of ether on each bid option (provided that the time has not expired);
+                1. the bet of the user gets recorded in the blockchain through a WEBAPI call to a method of "dApp Builder" Betting smart contract. The amount of bet is transferred to "dApp Builder" Betting smart contract
             1. An option to see the bid and (potentially) re-call unless it is too late
             1. An option to see who won the bet (one it is decided)
         1. For the "bet oracle"
@@ -74,10 +75,10 @@ The following smart contracts will be initially available on **dApps Builder** p
         1. configures the address to send the ether to;
         1. funds the smart contract with the necessary amount of ether;
         1. configured 1 or more Ether addresses that need to approve the sending of Ether.
-    1. whoever installed the widget
-        1. if the mobile device has the Ether address of the destination then we just show if the ether was already sent or we are still waiting for the signatures (we can list who are awaiting the signatures from). Or we show that all the signatures were collected and such and such time and the ether was transferred;
-        1. if the mobile device has the Ether address of the one of the approvers of the transaction then we show them the button or approve (unless they have already done so);
-        1. if the mobile device has none of these addresses then we show an ad for **dApps IBuilder** (or whatever the name of the new company).
+    1. the user of the widget
+        1. if the desktop or mobile device has the Ethereum address of the destination then we just show if the ether was already sent or we are still waiting for the signatures (we can list who are awaiting the signatures from). Or we show that all the signatures were collected and such and such time and the ether was transferred;
+        1. if the desktop or mobile device has the Ethereum address of the one of the approvers of the transaction then we show them the button or approve (unless they have already done so);
+        1. if the desktop or mobile device has none of these addresses then we show an ad for **dApps IBuilder** (or whatever the name of the new company).
 
 ## Customization and deploy of smart contracts
 
