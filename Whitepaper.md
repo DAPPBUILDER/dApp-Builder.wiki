@@ -16,7 +16,7 @@ The user will login into our system using one of these identity providers.
 
 ## Once the user has logged into our system, she can do one of the two things:
 
-1. Customize a mobile UI/UX to one of the standard dApps developed by **dApps Builder**. The description of these dApps is available below. In this case we provide to the users something like [Microsoft Frontpage](https://en.wikipedia.org/wiki/Microsoft_FrontPage) for smart contracts.
+1. Customize a mobile UI/UX to one of the standard dApps developed by **dApps Builder**. The description of these dApps is available below. In this case we provide to the users something like [WIX.com](https://www.wix.com/) for smart contracts.
 
     The UI/UX of dApp created using such constructor is accessible from:
     1. a mobile device where dApp is integrated as a widget. In this case connection to Blockchain, signing of the transactions, saving of the accounts happens by means built into the widget.
