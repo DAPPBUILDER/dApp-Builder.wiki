@@ -39,47 +39,47 @@ Once the user has logged into our system, she can do one of the two things:
 
 The following smart contracts will be initially available on **dApps Builder** platform
 
-1. **Voting**
-    1. in **dApp Builder** the owner customizes:
-        1. the list of options/candidates to vote for, giving them
-            1. a name/description
-            1. a picture (optionally)
-        1. whether or not the voting is "blind"
-    1. the module widget shows:
-        1. a list of configured candidates with pictures and click on a candidate image/name to record his/her vote
-            1. The vote of the user gets recorded in Ethereum blockchain through a WEBAPI call to a method of **dApp Builder** voting smart contract;
-        1. Also shown are:
-            1. If the voting is "blind" - how many votes are given for which candidate
-            1. if the voting is not "blind" - how many votes are given for which candidate and by whom
-1. **Betting/Escrow**
-    1. in **dApp Builder** the owner customizes
-        1. a list of options for betting, giving them:
-            1. a name/description
-            1. a picture (optionally)
-        1. the maximum and minimum amount of bid;
-        1. the time after which the bids are no longer accepted
-        1. the Ethereum address of the "oracle" (could be his/her own address)
-        1. A small amount of Ether that "bet oracle" gets for his fair choosing of the winning bet
-    1. The mobule widget shows:
-        1. For those who are not "bet oracle"
-            1. an option to let user to bet a certain amount of ether on each bid option (provided that the time has not expired);
-                1. the bet of the user gets recorded in the blockchain through a WEBAPI call to a method of "dApp Builder" Betting smart contract. The amount of bet is transferred to "dApp Builder" Betting smart contract
-            1. An option to see the bid and (potentially) re-call unless it is too late
-            1. An option to see who won the bet (one it is decided)
-        1. For the "bet oracle"
-            1. before the end of bidding the widget just shows a message saying "The bidding is not yet over till [date]"
-            1. after the end of bidding the widget shows the list of bids and let the "bet oracle" choose the winning bet.
-                1. The choice of winning bet is recorded by a WEBAPI call to "dApp Builder" smart contract. At this point the money accumulated in the smart contract get re-distributed to the users who made the right bet (minus the small pre-configured amount that goes to the Ethereum address of the "bet oracle" for his fair choosing of the winning bet/bid)
-1. **Multisig Wallet**
-    1. the owner
-        1. configures amount of ether to send;
-        1. configures the address to send the ether to;
-        1. funds the smart contract with the necessary amount of ether;
-        1. configured 1 or more Ether addresses that need to approve the sending of Ether.
-    1. the user of the widget
-        1. if the desktop or mobile device has the Ethereum address of the destination then we just show if the ether was already sent or we are still waiting for the signatures (we can list who are awaiting the signatures from). Or we show that all the signatures were collected and such and such time and the ether was transferred;
-        1. if the desktop or mobile device has the Ethereum address of the one of the approvers of the transaction then we show them the button or approve (unless they have already done so);
-        1. if the desktop or mobile device has none of these addresses then we show an ad for **dApps IBuilder** (or whatever the name of the new company).
+### Voting
+1. in **dApp Builder** the owner customizes:
+     1. the list of options/candidates to vote for, giving them
+         1. a name/description
+        1. a picture (optionally)
+     1. whether or not the voting is "blind"
+1. the module widget shows:
+    1. a list of configured candidates with pictures and click on a candidate image/name to record his/her vote
+        1. The vote of the user gets recorded in Ethereum blockchain through a WEBAPI call to a method of **dApp Builder** voting smart contract;
+    1. Also shown are:
+        1. If the voting is "blind" - how many votes are given for which candidate
+        1. if the voting is not "blind" - how many votes are given for which candidate and by whom
+### Betting/Escrow
+1. in **dApp Builder** the owner customizes
+    1. a list of options for betting, giving them:
+        1. a name/description
+        1. a picture (optionally)
+    1. the maximum and minimum amount of bid;
+    1. the time after which the bids are no longer accepted
+    1. the Ethereum address of the "oracle" (could be his/her own address)
+    1. A small amount of Ether that "bet oracle" gets for his fair choosing of the winning bet
+1. The mobule widget shows:
+    1. For those who are not "bet oracle"
+       1. an option to let user to bet a certain amount of ether on each bid option (provided that the time has not expired);
+            1. the bet of the user gets recorded in the blockchain through a WEBAPI call to a method of "dApp Builder" Betting smart contract. The amount of bet is transferred to "dApp Builder" Betting smart contract
+        1. An option to see the bid and (potentially) re-call unless it is too late
+        1. An option to see who won the bet (one it is decided)
+    1. For the "bet oracle"
+        1. before the end of bidding the widget just shows a message saying "The bidding is not yet over till [date]"
+        1. after the end of bidding the widget shows the list of bids and let the "bet oracle" choose the winning bet.
+            1. The choice of winning bet is recorded by a WEBAPI call to "dApp Builder" smart contract. At this point the money accumulated in the smart contract get re-distributed to the users who made the right bet (minus the small pre-configured amount that goes to the Ethereum address of the "bet oracle" for his fair choosing of the winning bet/bid)
+### **Multisig Wallet**
+1. the owner
+    1. configures amount of ether to send;
+    1. configures the address to send the ether to;
+    1. funds the smart contract with the necessary amount of ether;
+    1. configured 1 or more Ether addresses that need to approve the sending of Ether.
+1. the user of the widget
+    1. if the desktop or mobile device has the Ethereum address of the destination then we just show if the ether was already sent or we are still waiting for the signatures (we can list who are awaiting the signatures from). Or we show that all the signatures were collected and such and such time and the ether was transferred;
+    1. if the desktop or mobile device has the Ethereum address of the one of the approvers of the transaction then we show them the button or approve (unless they have already done so);
+    1. if the desktop or mobile device has none of these addresses then we show an ad for **dApps IBuilder** (or whatever the name of the new company).
 
 ## Customization and deploy of smart contracts
 
