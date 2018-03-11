@@ -81,7 +81,7 @@ The following smart contracts will be initially available on **dApps Builder** p
     1. if the desktop or mobile device has the Ethereum address of the one of the approvers of the transaction then we show them the button or approve (unless they have already done so);
     1. if the desktop or mobile device has none of these addresses then we show an ad for **dApps IBuilder** (or whatever the name of the new company).
 
-## Customization and deploy of smart contracts
+## Customization and deployment of smart contracts
 
 Using a smart contract specific web form, the user picks customizable values in the contract, for example, she may choose the list of candidates for Voting. When the user presses "Submit" button, we initialize a user record in a pre-deployed **dApp Builder** smart contract in Ethereum blockchain. The user pays for Gas required by this transaction, the gas can be paid through integration with **MetaMask**.
 
