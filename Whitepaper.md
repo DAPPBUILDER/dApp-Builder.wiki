@@ -51,7 +51,7 @@ The following smart contracts will be initially available on **dApps Builder** p
     1. Also shown are:
         1. If the voting is "blind" - how many votes are given for which candidate
         1. if the voting is not "blind" - how many votes are given for which candidate and by whom
-### Betting/Escrow
+### **Escrow**
 1. in **dApp Builder** the owner customizes
     1. a list of options for betting, giving them:
         1. a name/description
@@ -70,6 +70,27 @@ The following smart contracts will be initially available on **dApps Builder** p
         1. before the end of bidding the widget just shows a message saying "The bidding is not yet over till [date]"
         1. after the end of bidding the widget shows the list of bids and let the "bet oracle" choose the winning bet.
             1. The choice of winning bet is recorded by a WEBAPI call to "dApp Builder" smart contract. At this point the money accumulated in the smart contract get re-distributed to the users who made the right bet (minus the small pre-configured amount that goes to the Ethereum address of the "bet oracle" for his fair choosing of the winning bet/bid)
+
+### **Betting**
+1. in **dApp Builder** the owner customizes
+    1. a list of options for betting, giving them:
+        1. a name/description
+        1. a picture (optionally)
+    1. the maximum and minimum amount of bid;
+    1. the time after which the bids are no longer accepted
+    1. the Ethereum address of the "oracle" (could be his/her own address)
+    1. A small amount of Ether that "bet oracle" gets for his fair choosing of the winning bet
+1. The mobule widget shows:
+    1. For those who are not "bet oracle"
+       1. an option to let user to bet a certain amount of ether on each bid option (provided that the time has not expired);
+            1. the bet of the user gets recorded in the blockchain through a WEBAPI call to a method of "dApp Builder" Betting smart contract. The amount of bet is transferred to "dApp Builder" Betting smart contract
+        1. An option to see the bid and (potentially) re-call unless it is too late
+        1. An option to see who won the bet (one it is decided)
+    1. For the "bet oracle"
+        1. before the end of bidding the widget just shows a message saying "The bidding is not yet over till [date]"
+        1. after the end of bidding the widget shows the list of bids and let the "bet oracle" choose the winning bet.
+            1. The choice of winning bet is recorded by a WEBAPI call to "dApp Builder" smart contract. At this point the money accumulated in the smart contract get evenly re-distributed to the users who made the right bet (minus the small pre-configured amount that goes to the Ethereum address of the "bet oracle" for his fair choosing of the winning bet/bid)
+
 ### **Multisig Wallet**
 1. the owner
     1. configures amount of ether to send;
